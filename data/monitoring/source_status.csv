@@ -816,3 +816,8 @@ run_timestamp,source,status,record_count,latency_ms,is_fallback,error
 20261130_063206,google_places,skipped,0,0.2,False,GOOGLE_PLACES_API_KEY is not set
 20261130_063206,external_menu_csv,success,33,2.3,False,
 20261130_063206,community_experience,success,0,1.0,False,
+20261201_011331,kathiyawadi_seed_workbook,success,108,7.3,False,
+20261201_011331,openstreetmap_overpass,failed,0,302568.0,False,"HTTPSConnectionPool(host='overpass.private.coffee', port=443): Read timed out. (read timeout=35)"
+20261201_011331,google_places,skipped,0,0.0,False,GOOGLE_PLACES_API_KEY is not set
+20261201_011331,external_menu_csv,success,33,2.8,False,
+20261201_011331,community_experience,success,0,1.2,False,
