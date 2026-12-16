@@ -975,3 +975,6 @@
 {"run_timestamp": "20261214_032237", "source": "google_places", "error": "GOOGLE_PLACES_API_KEY is not set", "type": "skipped"}
 {"run_timestamp": "20261215_093433", "source": "google_places", "error": "GOOGLE_PLACES_API_KEY is not set"}
 {"run_timestamp": "20261215_093433", "source": "google_places", "error": "GOOGLE_PLACES_API_KEY is not set", "type": "skipped"}
+{"run_timestamp": "20261216_053746", "source": "openstreetmap_overpass", "error": "HTTPSConnectionPool(host='overpass-api.de', port=443): Read timed out. (read timeout=35)", "endpoint": "https://overpass-api.de/api/interpreter", "attempt": 0}
+{"run_timestamp": "20261216_053746", "source": "google_places", "error": "GOOGLE_PLACES_API_KEY is not set"}
+{"run_timestamp": "20261216_053746", "source": "google_places", "error": "GOOGLE_PLACES_API_KEY is not set", "type": "skipped"}
