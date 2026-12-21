@@ -956,3 +956,8 @@ run_timestamp,source,status,record_count,latency_ms,is_fallback,error
 20261220_165453,google_places,skipped,0,0.0,False,GOOGLE_PLACES_API_KEY is not set
 20261220_165453,external_menu_csv,success,33,2.7,False,
 20261220_165453,community_experience,success,0,1.2,False,
+20261221_041516,kathiyawadi_seed_workbook,success,108,11.6,False,
+20261221_041516,openstreetmap_overpass,failed,0,88699.6,False,Expecting value: line 1 column 1 (char 0)
+20261221_041516,google_places,skipped,0,0.1,False,GOOGLE_PLACES_API_KEY is not set
+20261221_041516,external_menu_csv,success,33,3.6,False,
+20261221_041516,community_experience,success,0,1.6,False,
