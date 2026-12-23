@@ -1123,3 +1123,5 @@
 {"run_timestamp": "20261222_184917", "source": "google_places", "error": "GOOGLE_PLACES_API_KEY is not set"}
 {"run_timestamp": "20261222_184917", "source": "openstreetmap_overpass", "error": "Expecting value: line 1 column 1 (char 0)"}
 {"run_timestamp": "20261222_184917", "source": "google_places", "error": "GOOGLE_PLACES_API_KEY is not set", "type": "skipped"}
+{"run_timestamp": "20261223_045757", "source": "google_places", "error": "GOOGLE_PLACES_API_KEY is not set"}
+{"run_timestamp": "20261223_045757", "source": "google_places", "error": "GOOGLE_PLACES_API_KEY is not set", "type": "skipped"}
