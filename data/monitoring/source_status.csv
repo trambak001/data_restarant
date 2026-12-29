@@ -1041,3 +1041,8 @@ run_timestamp,source,status,record_count,latency_ms,is_fallback,error
 20261229_060616,google_places,skipped,0,0.1,False,GOOGLE_PLACES_API_KEY is not set
 20261229_060616,external_menu_csv,success,33,2.3,False,
 20261229_060616,community_experience,success,0,1.1,False,
+20261229_194014,kathiyawadi_seed_workbook,success,108,7.1,False,
+20261229_194014,openstreetmap_overpass,failed,0,11008.8,False,https://overpass.private.coffee/api/interpreter returned status 504
+20261229_194014,google_places,skipped,0,0.0,False,GOOGLE_PLACES_API_KEY is not set
+20261229_194014,external_menu_csv,success,33,2.8,False,
+20261229_194014,community_experience,success,0,1.2,False,
