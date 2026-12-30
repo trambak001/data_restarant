@@ -1164,3 +1164,5 @@
 {"run_timestamp": "20261229_194014", "source": "google_places", "error": "GOOGLE_PLACES_API_KEY is not set", "type": "skipped"}
 {"run_timestamp": "20261230_051103", "source": "google_places", "error": "GOOGLE_PLACES_API_KEY is not set"}
 {"run_timestamp": "20261230_051103", "source": "google_places", "error": "GOOGLE_PLACES_API_KEY is not set", "type": "skipped"}
+{"run_timestamp": "20261230_190621", "source": "google_places", "error": "GOOGLE_PLACES_API_KEY is not set"}
+{"run_timestamp": "20261230_190621", "source": "google_places", "error": "GOOGLE_PLACES_API_KEY is not set", "type": "skipped"}
